@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:700px;margin:0 auto;padding:20px;line-height:1.6;color:#222}
+h1,h2{color:#111}
+a{color:#0b5ed7}
+</style>
+</head>
+<body>
+<h1>Politique de confidentialité</h1>
+<p>Dernière mise à jour : 29 novembre 2026</p>
+
+<h2>1. Introduction</h2>
+<p>Le respect de votre vie privée est important. Cette page explique quelles informations peuvent être collectées lorsque vous utilisez ce site et comment elles sont utilisées.</p>
+
+<h2>2. Données collectées</h2>
+<p>Ce site ne demande pas de création de compte et ne collecte pas volontairement de données personnelles. Si vous m'écrivez par e-mail via la page Contact, j'utilise votre adresse et votre message uniquement pour vous répondre.</p>
+
+<h2>3. Cookies et services tiers</h2>
+<p>Ce site peut utiliser des cookies ou des services tiers (par exemple des statistiques de visite ou de la publicité). Ces services peuvent collecter des informations anonymes comme votre type d'appareil, votre navigateur ou les pages visitées. Vous pouvez refuser ou supprimer les cookies dans les paramètres de votre navigateur.</p>
+
+<h2>4. Publicité</h2>
+<p>Si des publicités sont affichées, des partenaires tiers, dont Google, peuvent utiliser des cookies pour afficher des annonces en fonction de vos visites sur ce site et sur d'autres sites. Vous pouvez désactiver la personnalisation des annonces dans les paramètres de votre compte Google.</p>
+
+<h2>5. Liens externes</h2>
+<p>Ce site peut contenir des liens vers d'autres sites. Je ne suis pas responsable de leur contenu ni de leurs pratiques de confidentialité.</p>
+
+<h2>6. Jeux et données locales</h2>
+<p>Les jeux de ce site fonctionnent dans votre navigateur. Les scores ou réglages éventuels restent sur votre appareil et ne sont pas envoyés à un serveur.</p>
+
+<h2>7. Vos droits</h2>
+<p>Vous pouvez demander l'accès, la correction ou la suppression des données que vous m'avez transmises (par exemple par e-mail) en me contactant.</p>
+
+<h2>8. Contact</h2>
+<p>Pour toute question : <a href="contact.html">page Contact</a> ou VOTRE-EMAIL@exemple.com</p>
+
+<p style="text-align:center;padding:20px"><a href="index.html">Retour à l'accueil</a></p>
+</body>
+</html>
