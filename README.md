@@ -1,1 +1,1 @@
-# ak77U.github.io.
+# ak77u.github.io
