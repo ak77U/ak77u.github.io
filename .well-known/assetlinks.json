@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ak77u.arcadekreyol",
+      "sha256_cert_fingerprints": [
+        "29:B2:40:60:78:50:88:F3:8E:8B:D9:44:E8:70:18:68:56:8A:FC:41:98:23:DF:CC:C3:CB:95:77:1A:D6:53:E1"
+      ]
+    }
+  }
+]
