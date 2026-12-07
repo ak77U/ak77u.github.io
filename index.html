@@ -2,15 +2,13 @@
 <html lang="fr">
 <head> <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6611423599626168"
      crossorigin="anonymous"></script>
-<meta charset="utf-8"><link rel="manifest" href="/manifest.json">
-<script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js'));
-}
-</script>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Arcade Kreyol : 10 mini-jeux gratuits jouables sur téléphone et ordinateur.">
 <meta name="theme-color" content="#11152d">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>Arcade Kreyol — 10 jeux gratuits</title>
 <style>
 :root{--bg:#0b1024;--panel:#171d3b;--panel2:#20294c;--text:#f7f8ff;--muted:#b9c2df;--purple:#7957ff;--mint:#50e0c0;--line:#344064;--gold:#ffd166}
@@ -63,7 +61,8 @@ input{background:#0d1430;border:1px solid var(--line);border-radius:10px;color:w
 .catch-target{position:absolute;border-radius:50%;padding:0;width:48px;height:48px;background:var(--gold);color:#17203d;font-size:1.3rem}
 .notice{padding:24px;margin:0 0 45px;border:1px solid var(--line);border-radius:18px;background:#ffffff08}
 footer{text-align:center;color:var(--muted);border-top:1px solid #ffffff1b;padding:25px 16px}
-@media(max-width:760px){header{display:block}nav{margin-top:8px;gap:13px}.games{grid-template-columns:1fr}.game-card{display:grid;grid-template-columns:90px 1fr;gap:0 13px;align-items:center}.art{grid-row:span 4;height:90px;margin:0;font-size:2.7rem}.game-card h3,.game-card p,.game-card .tag,.game-card button{grid-column:2}.game-card p{min-height:0}.game-card button{margin-top:4px}}
+.game-card p.how{font-size:.92rem;color:var(--text);background:#ffffff0a;border-left:3px solid var(--mint);border-radius:8px;padding:8px 10px;margin:0 0 12px;min-height:0}
+@media(max-width:760px){header{display:block}nav{margin-top:8px;gap:13px}.games{grid-template-columns:1fr}.game-card{display:grid;grid-template-columns:90px 1fr;gap:0 13px;align-items:center}.art{grid-row:span 5;height:90px;margin:0;font-size:2.7rem}.game-card h3,.game-card p,.game-card .tag,.game-card button{grid-column:2}.game-card p{min-height:0}.game-card button{margin-top:4px}}
 </style>
 </head>
 <body>
@@ -74,22 +73,21 @@ footer{text-align:center;color:var(--muted);border-top:1px solid #ffffff1b;paddi
 <section id="zone-jeu" aria-live="polite"><div class="play-panel" id="play-panel"><h2>🎮 Espace de jeu</h2><p class="muted">Choisis un jeu ci-dessus pour commencer.</p></div></section>
 <section class="notice" id="apropos"><h2>Bienvenue sur Arcade Kreyol</h2><p>Une plateforme de mini-jeux gratuits, conçue pour les téléphones et les ordinateurs. Amuse-toi et bats tes propres records !</p></section>
 </main>
-<footer id="contact">© 2026 Arcade Kreyol. Tous droits réservés. · Jeux gratuits</footer>
-<script>
+<footer id="contact">© 2026 Arcade Kreyol. Tous droits réservés. · Jeux gratuits · <a href="politique-confidentialite.html">Politique de confidentialité</a></footer><script>
 const games=[
- ['memory','🧠','Memory Challenge','Retrouve les 8 paires de symboles.'],
- ['reflex','⚡','Réflexe Express','Teste ta vitesse de réaction.'],
- ['number','🔢','Nombre Mystère','Trouve le nombre secret entre 1 et 100.'],
- ['xo','⭕','Morpion','Affronte l’ordinateur au morpion.'],
- ['rps','✊','Pierre-Feuille-Ciseaux','Joue contre l’ordinateur.'],
- ['tap','👆','Tap Challenge','Fais le plus de clics en 15 secondes.'],
- ['snake','🐍','Snake Kreyol','Mange les pommes sans toucher les murs.'],
- ['math','➗','Défi Calcul','Résous le maximum de calculs.'],
- ['word','🔤','Mot Mélangé','Retrouve le mot caché.'],
- ['catch','⭐','Attrape les étoiles','Attrape les étoiles avant la fin du temps.']
+ ['memory','🧠','Memory Challenge','Retrouve les 8 paires de symboles.','Retourne deux cartes à la fois. Si les deux symboles sont identiques, la paire reste visible. Trouve les 8 paires en un minimum de coups.'],
+ ['reflex','⚡','Réflexe Express','Teste ta vitesse de réaction.','Appuie sur Démarrer, attends que le bouton devienne vert, puis clique le plus vite possible. Ton temps s’affiche en millisecondes.'],
+ ['number','🔢','Nombre Mystère','Trouve le nombre secret entre 1 et 100.','Entre un nombre entre 1 et 100 et valide. Le jeu t’indique si le nombre secret est plus grand ou plus petit. Trouve-le en un minimum d’essais.'],
+ ['xo','⭕','Morpion','Affronte l’ordinateur au morpion.','Tu joues avec X et l’ordinateur avec O. Aligne trois symboles horizontalement, verticalement ou en diagonale pour gagner.'],
+ ['rps','✊','Pierre-Feuille-Ciseaux','Joue contre l’ordinateur.','Choisis Pierre, Feuille ou Ciseaux. Pierre bat Ciseaux, Ciseaux battent Feuille et Feuille bat Pierre. Le score s’affiche sous les boutons.'],
+ ['tap','👆','Tap Challenge','Fais le plus de clics en 15 secondes.','Appuie sur Démarrer, puis touche le bouton TOUCHE ! le plus de fois possible pendant 15 secondes.'],
+ ['snake','🐍','Snake Kreyol','Mange les pommes sans toucher les murs.','Dirige le serpent avec les flèches du clavier ou les boutons à l’écran. Mange les pommes pour marquer, mais évite les murs et ton propre corps.'],
+ ['math','➗','Défi Calcul','Résous le maximum de calculs.','Résous le calcul affiché, tape ta réponse et valide. Chaque bonne réponse rapporte 1 point, puis une nouvelle question apparaît.'],
+ ['word','🔤','Mot Mélangé','Retrouve le mot caché.','Les lettres du mot sont mélangées. Remets-les dans le bon ordre, écris le mot et valide.'],
+ ['catch','⭐','Attrape les étoiles','Attrape les étoiles avant la fin du temps.','Tape sur les étoiles dès qu’elles apparaissent : elles disparaissent vite ! Attrape-en le plus possible en 20 secondes.']
 ];
 const list=document.getElementById('game-list'),panel=document.getElementById('play-panel');
-games.forEach(g=>{const c=document.createElement('article');c.className='game-card';c.innerHTML=`<div class="art">${g[1]}</div><h3>${g[2]}</h3><p>${g[3]}</p><span class="tag">Jouable maintenant</span><button onclick="startGame('${g[0]}')">Jouer maintenant</button>`;list.appendChild(c)});
+games.forEach(g=>{const c=document.createElement('article');c.className='game-card';c.innerHTML=`<div class="art">${g[1]}</div><h3>${g[2]}</h3><p>${g[3]}</p><p class="how"><strong>Comment jouer :</strong> ${g[4]}</p><span class="tag">Jouable maintenant</span><button onclick="startGame('${g[0]}')">Jouer maintenant</button>`;list.appendChild(c)});
 let timers=[],snakeLoop=null,catchLoop=null;
 function clearGames(){timers.forEach(clearTimeout);timers=[];if(snakeLoop)clearInterval(snakeLoop);if(catchLoop)clearInterval(catchLoop);snakeLoop=catchLoop=null}
 function later(fn,ms){const t=setTimeout(fn,ms);timers.push(t);return t}
@@ -160,6 +158,7 @@ function catchStars(){
  const area=document.getElementById('catcharea');function spawn(){if(!active)return;let b=document.createElement('button');b.className='catch-target';b.textContent='⭐';b.style.left=Math.random()*Math.max(0,area.clientWidth-50)+'px';b.style.top=Math.random()*Math.max(0,area.clientHeight-50)+'px';b.onclick=()=>{if(active){score++;b.remove();document.getElementById('cstat').textContent=`Score : ${score} · Temps : ${left} s`}};area.appendChild(b);later(()=>b.remove(),950)}
  spawn();catchLoop=setInterval(spawn,700);let iv=setInterval(()=>{left--;document.getElementById('cstat').textContent=`Score : ${score} · Temps : ${left} s`;if(left<=0){active=false;clearInterval(iv);clearInterval(catchLoop);document.getElementById('cstat').textContent=`Terminé ! Score final : ${score} ⭐`}},1000);timers.push(iv);
 }
+if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}
 </script>
-</body><p style="text-align:center;padding:20px"><a href="about.html">À propos</a> · <a href="contact.html">Contact</a> · <a href="politique-confidentialite.html">Politique de confidentialité</a></p>
+</body>
 </html>
