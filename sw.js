@@ -1,4 +1,4 @@
-const CACHE = 'arcade-kreyol-v1';
+const CACHE = 'arcade-kreyol-v2';
 const FILES = [
   '/',
   '/index.html',
